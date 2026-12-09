@@ -1,255 +1,224 @@
-# Happy Horse 1.0
+<div align="center">
 
-English | [Español](README.es.md) | [Português](README.pt.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Türkçe](README.tr.md) | [繁體中文](README.zh-TW.md) | [简体中文](README.zh-CN.md) | [Русский](README.ru.md)
+<a href="https://evolink.ai/blog/happy-wan-video-workflows?utm_source=github&amp;utm_medium=banner&amp;utm_campaign=happywan-video-use-cases&amp;utm_content=readme_banner"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/happywan-gallery.jpg" alt="HappyWan Video Use Cases" width="760"></a>
 
-[![Happy Horse 1.0 Banner](banner.png)](https://evolink.ai/happy-horse?utm_source=github_readme_en&utm_medium=banner&utm_campaign=happy-horse)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+[![Try HappyWan in your browser](https://img.shields.io/badge/HappyWan-Playground-black)](https://evolink.ai/happy-wan?utm_source=github&utm_medium=badge&utm_campaign=happywan-video-use-cases&utm_content=model_try)
 
-Track the latest Happy Horse 1.0 signals in one place — API integration guides, multi-model benchmark comparisons, runnable scripts, and community reaction across X and Reddit.
+[![English](https://img.shields.io/badge/English-111111)](README.md)
+[![Español](https://img.shields.io/badge/Espa%C3%B1ol-ffb703)](README_es.md)
+[![Português](https://img.shields.io/badge/Portugu%C3%AAs-2a9d8f)](README_pt.md)
+[![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-52b788)](README_ja.md)
+[![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-4ea8de)](README_ko.md)
+[![Deutsch](https://img.shields.io/badge/Deutsch-f4a261)](README_de.md)
+[![Français](https://img.shields.io/badge/Fran%C3%A7ais-e76f51)](README_fr.md)
+[![Türkçe](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-d62828)](README_tr.md)
+[![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-8338ec)](README_zh-TW.md)
+[![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-ef476f)](README_zh-CN.md)
+[![Русский](https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-577590)](README_ru.md)
 
-Happy Horse 1.0 is trending because it broke into top AI video benchmark discussions, `@HappyHorseATH` appeared as the official X account, and Alibaba Group publicly posted about it. At the same time, there is still no confirmed official website, official domain, or official try-it URL.
+</div>
 
-[Join Early Access](https://evolink.ai/happy-horse?utm_source=github_readme_en&utm_medium=cta&utm_campaign=happy-horse)
+## 🍌 Introduction
 
-## Table of Contents
+Explore creator examples made with Alibaba ATH's HappyWan video model. Watch complete clips and follow the original posts to see the workflow and its limitations.
 
-- [API Quick Start](#api-quick-start)
-- [Model Comparison Overview](#model-comparison-overview)
-- [Video Sample Gallery](#video-sample-gallery)
-- [Creation Guide](#creation-guide)
-- [Running the Scripts](#running-the-scripts)
-- [Trending Context & Community Signals](#trending-context--community-signals)
-- [Happy Horse 1.0 Benchmarks](#happy-horse-10-benchmarks)
-- [FAQ](#faq)
-- [Disclaimer](#disclaimer)
+## 📊 Overview
 
-## API Quick Start
+- **101** selected HappyWan cases covering story, motion, production, animation, ads, voice and comparison tests.
+- Each case identifies the creator, source, date and a practical takeaway. Platform sponsorship and self-reported results are identified where disclosed.
 
-Happy Horse 1.0 API is live via [Evolink](https://evolink.ai). Get your API key from the [API Key Management Page](https://evolink.ai/dashboard/keys).
+> [!NOTE]
+> Creator comparisons reflect the clips and settings described in the sources. Conditions can differ across tests.
 
-Text-to-Video — single curl call, async task:
+<a id="quick-start"></a>
+## ⚡ Quick Start
 
-```bash
-curl --request POST \
-  --url https://api.evolink.ai/v1/videos/generations \
-  --header 'Authorization: Bearer YOUR_API_KEY' \
-  --header 'Content-Type: application/json' \
-  --data '{
-  "model": "happyhorse-1.0-text-to-video",
-  "prompt": "A horse galloping through a sunlit meadow, golden hour lighting, cinematic wide shot",
-  "quality": "720p",
-  "aspect_ratio": "16:9",
-  "duration": 5,
-  "seed": 42
-}'
-```
+[Try HappyWan in your browser](https://evolink.ai/happy-wan?utm_source=github&utm_medium=quickstart&utm_campaign=happywan-video-use-cases&utm_content=browser_try). Start with a short prompt or a reference image, then compare the full result with the original examples.
 
-The response returns a task ID — poll it to get the video URL (valid 24h).
 
-Key parameters:
+## 📑 Menu
 
-| Parameter | Options | Default |
-|-----------|---------|---------|
-| `quality` | `720p`, `1080p` | `720p` |
-| `aspect_ratio` | `16:9`, `9:16`, `1:1`, `4:3`, `3:4` | `16:9` |
-| `duration` | `3`–`15` seconds | `5` |
+- [🎬 Comparisons and Tests](#comparisons-and-tests) (32)
+- [🎬 Production Workflows](#production-workflows) (12)
+- [🎬 Motion and Effects](#motion-and-effects) (14)
+- [🎬 Long Scenes and Shorts](#long-scenes-and-shorts) (18)
+- [🎬 Animation and Characters](#animation-and-characters) (11)
+- [🎬 Ads and UGC](#ads-and-ugc) (3)
+- [🎬 Voice and Performance](#voice-and-performance) (11)
+- [Related Repositories](#related-repositories)
+- [Quick Start](#quick-start)
+- [Acknowledge](#acknowledge)
 
-Prompt tip: shot-by-shot descriptions yield better multi-shot results — e.g. `Shot 1 [0~3s] wide angle: ...; Shot 2 [3~6s] medium shot: ...`
+<a id="comparisons-and-tests"></a>
 
-Full API docs: [Text-to-Video](https://docs.evolink.ai/en/api-manual/video-series/happyhorse1.0/happyhorse-1.0-text-to-video) · [Image-to-Video](https://docs.evolink.ai/en/api-manual/video-series/happyhorse1.0/happyhorse-1.0-image-to-video)
+## 🎬 Comparisons and Tests
 
-## Model Comparison Overview
-
-How does Happy Horse stack up against other leading AI video generation models?
-
-| Model | Provider | T2V | I2V | Audio | Max Res | FPS | $/sec | API | Open Weights |
-|-------|----------|:---:|:---:|:-----:|---------|:---:|------:|:---:|:------------:|
-| Happy Horse 1.0 | Alibaba ATH | Yes | Yes | Yes | 1080p | 24 | TBD | Yes | Unconfirmed |
-| [Seedance 2.5 Early Access](https://evolink.ai/launch/seedance-2-5?utm_source=github&utm_medium=readme&utm_campaign=happyhorse-1.0) | ByteDance | Yes | Yes | No | 1080p | 24 | current Seedance 2 API path | Yes | No |
-| Kling 1.6 | Kuaishou | Yes | Yes | No | 1080p | 30 | $0.07 | Yes | No |
-| Runway Gen-4 | Runway | Yes | Yes | No | 1080p | 24 | $0.05 | Yes | No |
-| Pika 2.2 | Pika | Yes | Yes | No | 1080p | 24 | $0.06 | Yes | No |
-
-T2V = text-to-video, I2V = image-to-video. Full structured data: `benchmarks/models.json`
-
-## Video Sample Gallery
-
-We use a set of standardized prompts to compare output quality across models. Each prompt tests a specific capability:
-
-| Prompt | Tests | Difficulty |
-|--------|-------|:----------:|
-| White horse galloping through meadow | Motion quality, lighting | Medium |
-| Cat swimming underwater | Water physics, refraction | Hard |
-| City intersection dusk-to-night | Scene complexity, light trails | Hard |
-| Portrait with head turn and smile | Facial expressions, subtle motion | Hard |
-| Coffee being poured with steam | Fluid dynamics, light interaction | Medium |
-
-*Side-by-side comparison GIFs will be added as models are tested.*
-
-## Creation Guide
-
-Happy Horse 1.0 supports four core workflows. Choose the mode based on the assets you already have:
-
-| You have... | Best mode | Inputs |
-|-------------|-----------|--------|
-| Just an idea | Text-to-Video | Text prompt only |
-| One image you want to animate | First-frame Image-to-Video | 1 image + optional prompt |
-| Multiple images for style, identity, or storyboard control | Reference Image-to-Video | 1-9 images + required prompt |
-| An existing clip you want to modify | Video Editing | 1 video + optional reference images + prompt |
-
-### Prompt Formula
-
-A strong Happy Horse prompt usually follows this structure:
-
-`Scene + Subject + Motion + Audio`
-
-- **Scene**: where the action happens, including environment, lighting, and atmosphere
-- **Subject**: the person, object, or character the video focuses on
-- **Motion**: character movement, camera movement, and transitions
-- **Audio**: spoken lines, ambient sound, or sound effects when needed
-
-Example:
-
-```text
-[Scene] A sunlit Paris cafe in late afternoon.
-[Subject] A man in a navy suit sits across from a woman in a crimson dress.
-[Motion] He leans forward while she slowly stirs her coffee; the camera pushes in gently.
-[Audio] He says, "You knew from the beginning, didn't you?" over soft cafe ambience.
-```
-
-### First-frame vs Reference Image-to-Video
-
-| Mode | Image role | Image count | Prompt | Output framing |
-|------|------------|-------------|--------|----------------|
-| First-frame I2V | The uploaded image becomes frame 1 and is closely preserved | 1 | Optional, but recommended | Follows the source image |
-| Reference I2V | Images act as visual references for identity, style, or story beats | 1-9 | Required | Freely selectable: `16:9`, `9:16`, `1:1`, `4:3`, `3:4` |
-
-Use **first-frame mode** when the opening shot must match your source image exactly. Use **reference mode** when you want the model to borrow appearance, scene, or storyboard cues without locking the full composition to a single first frame.
-
-### Input Specs by Mode
-
-| Mode | Key input rules | Output rules |
-|------|-----------------|--------------|
-| Text-to-Video | Prompt required, up to 5000 English chars or 2500 Chinese chars | `720p`/`1080p`, `3-15s`, aspect ratio selectable |
-| First-frame I2V | 1 image, `.jpg`/`.jpeg`/`.png`/`.webp`, up to 30MB, short side >= 300px | `720p`/`1080p`, `3-15s`, framing follows the input image |
-| Reference I2V | 1-9 images, same image limits as above, prompt required | `720p`/`1080p`, `3-15s`, aspect ratio selectable |
-| Video Editing | 1 `.mp4`/`.mov` H264 video up to 100MB, optional 1-4 reference images | `720p`/`1080p`, `3-15s`, framing follows the source video |
-
-### Practical Tips
-
-#### Text-to-Video
-
-- Be concrete instead of abstract: describe subject, action, scene, camera language, and mood.
-- Match duration to complexity: `3-5s` for simple motion, `8-15s` for multi-step scenes.
-- Shot-by-shot prompts work well for narrative clips.
-
-#### First-frame Image-to-Video
-
-- Use a clean, high-quality image with a clear, unobstructed subject.
-- Focus the prompt on what happens after the still frame starts moving.
-- Pick images that already imply motion for better continuation.
-
-#### Reference Image-to-Video
-
-- Keep references visually consistent and close to the target aspect ratio.
-- Use prompt references like `Image 1`, `Image 2`, etc. when combining multiple assets.
-- Best for character consistency, style transfer, and storyboard-driven generation.
-
-#### Video Editing
-
-- State both what to change and what must stay unchanged.
-- Use reference images only when they directly support the intended edit.
-- Big style shifts may require matching lighting or audio instructions to avoid mismatch.
-
-### Common Use Cases
-
-- **Short drama**: character consistency, emotional close-ups, cinematic lighting
-- **E-commerce ads**: product demos, digital spokesperson videos, scalable creative production
-- **Social content**: stylized short clips, memes, product seeding, image-to-video remixing
-
-Full platform walkthrough, prompt examples, and Chinese usage guide: `happyhorse-master/guide.md`
-
-## Running the Scripts
-
-### Requirements
-
-- Python 3.10+
-- API keys for the models you want to use
-
-### Setup
-
-```bash
-cd scripts
-pip install -r requirements.txt
-cp .env.example .env
-# Edit .env with your API keys — you only need keys for the models you plan to use
-```
-
-### Commands
-
-```bash
-python generate.py --list                    # list all supported models
-python generate.py --model happyhorse-1.0 -p "prompt here"   # generate from one model
-python compare.py --dry-run -m happyhorse-1.0,seedance-2.0 -p "prompt"  # preview costs
-python compare.py -m happyhorse-1.0,seedance-2.0,kling-1.6 -p "prompt"   # run comparison
-```
-
-See `scripts/README.md` for full documentation and how to add new models.
-
-## Trending Context & Community Signals
-
-For background on why Happy Horse is trending and detailed social media signal tracking:
-
-- Trending Context — Latest 24h update, source map, why it's trending, current status
-- Community Signals — Signal snapshot, X/Twitter analysis, Reddit discussion
-
-## Happy Horse 1.0 Benchmarks
-
-The benchmark angle is the main reason this keyword is hot.
-
-What readers should understand:
-
-- People are not discussing Happy Horse because of a polished launch.
-- They are discussing it because it appeared to perform unusually well in a respected public comparison context.
-- That benchmark signal then caused speculation, reposting, reverse-engineering, and unofficial SEO pages.
-
-This means benchmark visibility created the demand before official clarity existed.
-
-## FAQ
-
-### Is this an official Happy Horse repository?
-
-No. This is a public intelligence hub built from social and community signals.
-
-### Is Happy Horse 1.0 open source?
-
-Open-source claims are widespread, but the strongest public signal points to API access via Evolink, not confirmed open weights.
-
-### Is there an official website or official try-it link?
-
-No confirmed one is publicly available right now. Claims about an official website, official domain, or official try-it URL should currently be treated as false or unofficial.
-
-### Is Happy Horse really better than Seedance 2.0?
-
-The public conversation says it is competitive enough to trigger real attention. It does not say that every serious user agrees it is clearly better in every scenario.
-
-### Why are so many people talking about Alibaba?
-
-Because the story moved from rumor to partial confirmation: Artificial Analysis tied Happy Horse to Alibaba's ATH AI Innovation Unit, `@HappyHorseATH` appeared as the official X account, and Alibaba Group posted a public recognition message.
-
-### Why does Reddit matter if X is bigger?
-
-Because Reddit exposes skepticism, open-weights interest, and tooling intent more clearly than the raw X hype cycle.
-
-### How do I use the comparison scripts?
-
-See [Running the Scripts](#running-the-scripts) above. You need Python 3.10+ and API keys for the models you want to test. The `--dry-run` flag lets you preview what will be called and estimated costs before making any API requests.
-
-### Which model should I use?
-
-It depends on your priorities. Happy Horse leads on benchmarks and is the only model with native audio — its API is live via [Evolink](https://evolink.ai). Runway Gen-4 offers the lowest per-second pricing, Kling 1.6 has the highest FPS, and Seedance 2.0 is strongest on physical consistency.
-
-## Disclaimer
-
-This repository is not an official Happy Horse project. It aggregates public discussion from X/Twitter and Reddit for research, monitoring, and discovery. Public claims can change quickly. Treat rumored technical details, release dates, attribution claims, website claims, and try-it links as provisional unless they are directly confirmed through a clearly official public channel.
-
-The comparison scripts call third-party APIs that may incur costs. Use the `--dry-run` flag to preview estimated costs before running. API endpoints, pricing, and availability are based on publicly available information and may change without notice.
+<table>
+<tr><td width="33%" valign="top"><a id="case-1"></a><a href="usecases/happywan-2130275709298036959.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130275709298036959/preview.gif" alt="Mechanical one-take from two frames" width="100%"></a><br><a href="https://x.com/liluocheng13/status/2130275709298036959"><b>Mechanical one-take from two frames</b></a><br><sub><a href="https://x.com/liluocheng13">@liluocheng13</a> · <a href="usecases/happywan-2130275709298036959.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-2"></a><a href="usecases/happywan-2130288285239099633.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130288285239099633/preview.gif" alt="Sunset scene from a shared storyboard" width="100%"></a><br><a href="https://x.com/zzhan8/status/2130288285239099633"><b>Sunset scene from a shared storyboard</b></a><br><sub><a href="https://x.com/zzhan8">@zzhan8</a> · <a href="usecases/happywan-2130288285239099633.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-3"></a><a href="usecases/happywan-2130462187365748847.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130462187365748847/preview.gif" alt="Fifty references in one lineup" width="100%"></a><br><a href="https://x.com/8bit_e/status/2130462187365748847"><b>Fifty references in one lineup</b></a><br><sub><a href="https://x.com/8bit_e">@8bit_e</a> · <a href="usecases/happywan-2130462187365748847.md">Use Case</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a id="case-4"></a><a href="usecases/happywan-2130498557178470795.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130498557178470795/preview.gif" alt="Earbud handling and cabin sound" width="100%"></a><br><a href="https://x.com/Kaitoo_AI/status/2130498557178470795"><b>Earbud handling and cabin sound</b></a><br><sub><a href="https://x.com/Kaitoo_AI">@Kaitoo_AI</a> · <a href="usecases/happywan-2130498557178470795.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-5"></a><a href="usecases/happywan-2130349595830239512.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130349595830239512/preview.gif" alt="Headphone ad pacing in the desert" width="100%"></a><br><a href="https://x.com/Just_sharon7/status/2130349595830239512"><b>Headphone ad pacing in the desert</b></a><br><sub><a href="https://x.com/Just_sharon7">@Just_sharon7</a> · <a href="usecases/happywan-2130349595830239512.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-6"></a><a href="usecases/happywan-2130374069745017315.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130374069745017315/preview.gif" alt="A walnut’s barcode during a chase" width="100%"></a><br><a href="https://x.com/AiwillsExpert/status/2130374069745017315"><b>A walnut’s barcode during a chase</b></a><br><sub><a href="https://x.com/AiwillsExpert">@AiwillsExpert</a> · <a href="usecases/happywan-2130374069745017315.md">Use Case</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a id="case-7"></a><a href="usecases/happywan-2130347726131110230.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130347726131110230/preview.gif" alt="Macro watches and beat-matched edits" width="100%"></a><br><a href="https://x.com/Vivienn1145/status/2130347726131110230"><b>Macro watches and beat-matched edits</b></a><br><sub><a href="https://x.com/Vivienn1145">@Vivienn1145</a> · <a href="usecases/happywan-2130347726131110230.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-8"></a><a href="usecases/happywan-2130357770138611925.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130357770138611925/preview.gif" alt="Footwear fit and buckle contact" width="100%"></a><br><a href="https://x.com/VictoriaBlddd/status/2130357770138611925"><b>Footwear fit and buckle contact</b></a><br><sub><a href="https://x.com/VictoriaBlddd">@VictoriaBlddd</a> · <a href="usecases/happywan-2130357770138611925.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-9"></a><a href="usecases/happywan-2130343372858552509.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130343372858552509/preview.gif" alt="Comic car effects and title cards" width="100%"></a><br><a href="https://x.com/theanu_Sayss/status/2130343372858552509"><b>Comic car effects and title cards</b></a><br><sub><a href="https://x.com/theanu_Sayss">@theanu_Sayss</a> · <a href="usecases/happywan-2130343372858552509.md">Use Case</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a id="case-10"></a><a href="usecases/happywan-2130342095588122643.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130342095588122643/preview.gif" alt="A snow scene’s cut and footsteps" width="100%"></a><br><a href="https://x.com/iam_mian7/status/2130342095588122643"><b>A snow scene’s cut and footsteps</b></a><br><sub><a href="https://x.com/iam_mian7">@iam_mian7</a> · <a href="usecases/happywan-2130342095588122643.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-11"></a><a href="usecases/happywan-2130351641652293905.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130351641652293905/preview.gif" alt="Skating contact and ice spray" width="100%"></a><br><a href="https://x.com/itx_elysia/status/2130351641652293905"><b>Skating contact and ice spray</b></a><br><sub><a href="https://x.com/itx_elysia">@itx_elysia</a> · <a href="usecases/happywan-2130351641652293905.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-12"></a><a href="usecases/happywan-2130281158747333016.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130281158747333016/preview.gif" alt="A two-model view in Scenario" width="100%"></a><br><a href="https://x.com/Scenario_gg/status/2130281158747333016"><b>A two-model view in Scenario</b></a><br><sub><a href="https://x.com/Scenario_gg">@Scenario_gg</a> · <a href="usecases/happywan-2130281158747333016.md">Use Case</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a id="case-13"></a><a href="usecases/happywan-2130431329435263142.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130431329435263142/preview.gif" alt="Train platform fight across three models" width="100%"></a><br><a href="https://x.com/iX00AI/status/2130431329435263142"><b>Train platform fight across three models</b></a><br><sub><a href="https://x.com/iX00AI">@iX00AI</a> · <a href="usecases/happywan-2130431329435263142.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-14"></a><a href="usecases/happywan-2130418390863098154.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130418390863098154/preview.gif" alt="Review a 720p chase after upscaling" width="100%"></a><br><a href="https://x.com/a0mUYucgm3JTJp9/status/2130418390863098154"><b>Review a 720p chase after upscaling</b></a><br><sub><a href="https://x.com/a0mUYucgm3JTJp9">@a0mUYucgm3JTJp9</a> · <a href="usecases/happywan-2130418390863098154.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-15"></a><a href="usecases/happywan-2130459691407102089.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130459691407102089/preview.gif" alt="Keep a reference hat consistent" width="100%"></a><br><a href="https://x.com/Xiemaimai610/status/2130459691407102089"><b>Keep a reference hat consistent</b></a><br><sub><a href="https://x.com/Xiemaimai610">@Xiemaimai610</a> · <a href="usecases/happywan-2130459691407102089.md">Use Case</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a id="case-16"></a><a href="usecases/happywan-2130305175231627474.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130305175231627474/preview.gif" alt="Look for blur in quick action" width="100%"></a><br><a href="https://x.com/0xInk_/status/2130305175231627474"><b>Look for blur in quick action</b></a><br><sub><a href="https://x.com/0xInk_">@0xInk_</a> · <a href="usecases/happywan-2130305175231627474.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-17"></a><a href="usecases/happywan-2130325511977251013.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130325511977251013/01.jpg" alt="Prime faces and mixed outfits" width="100%"></a><br><a href="https://x.com/pie_highsugar/status/2130325511977251013"><b>Prime faces and mixed outfits</b></a><br><sub><a href="https://x.com/pie_highsugar">@pie_highsugar</a> · <a href="usecases/happywan-2130325511977251013.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-18"></a><a href="usecases/happywan-2130441263035867434.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130441263035867434/preview.gif" alt="Identity drift in a group meal" width="100%"></a><br><a href="https://x.com/MukiTanaka/status/2130441263035867434"><b>Identity drift in a group meal</b></a><br><sub><a href="https://x.com/MukiTanaka">@MukiTanaka</a> · <a href="usecases/happywan-2130441263035867434.md">Use Case</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a id="case-19"></a><a href="usecases/happywan-2130307570166599680.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130307570166599680/preview.gif" alt="Compare movement from one prompt" width="100%"></a><br><a href="https://x.com/AIwithkhan/status/2130307570166599680"><b>Compare movement from one prompt</b></a><br><sub><a href="https://x.com/AIwithkhan">@AIwithkhan</a> · <a href="usecases/happywan-2130307570166599680.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-20"></a><a href="usecases/happywan-2130276054791274558.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130276054791274558/preview.gif" alt="A costume brief produces the wrong actor" width="100%"></a><br><a href="https://x.com/ClassicsTop/status/2130276054791274558"><b>A costume brief produces the wrong actor</b></a><br><sub><a href="https://x.com/ClassicsTop">@ClassicsTop</a> · <a href="usecases/happywan-2130276054791274558.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-21"></a><a href="usecases/happywan-2130344512010486002.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130344512010486002/preview.gif" alt="A slow-motion ranger across models" width="100%"></a><br><a href="https://x.com/chrisguyot/status/2130344512010486002"><b>A slow-motion ranger across models</b></a><br><sub><a href="https://x.com/chrisguyot">@chrisguyot</a> · <a href="usecases/happywan-2130344512010486002.md">Use Case</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a id="case-22"></a><a href="usecases/happywan-2130323657872511211.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130323657872511211/preview.gif" alt="Live-action and animated 30-second takes" width="100%"></a><br><a href="https://x.com/neko_suno0908/status/2130323657872511211"><b>Live-action and animated 30-second takes</b></a><br><sub><a href="https://x.com/neko_suno0908">@neko_suno0908</a> · <a href="usecases/happywan-2130323657872511211.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-23"></a><a href="usecases/happywan-2130310712954396722.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130310712954396722/preview.gif" alt="High-speed action with two shared images" width="100%"></a><br><a href="https://x.com/szounft/status/2130310712954396722"><b>High-speed action with two shared images</b></a><br><sub><a href="https://x.com/szounft">@szounft</a> · <a href="usecases/happywan-2130310712954396722.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-24"></a><a href="usecases/happywan-2130283000298697092.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130283000298697092/preview.gif" alt="The same orbit brief across three models" width="100%"></a><br><a href="https://x.com/liyue_ai/status/2130283000298697092"><b>The same orbit brief across three models</b></a><br><sub><a href="https://x.com/liyue_ai">@liyue_ai</a> · <a href="usecases/happywan-2130283000298697092.md">Use Case</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a id="case-25"></a><a href="usecases/happywan-2130269915731124418.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130269915731124418/preview.gif" alt="Unexpected human voices in robot footage" width="100%"></a><br><a href="https://x.com/PDyv9gdatT4132/status/2130269915731124418"><b>Unexpected human voices in robot footage</b></a><br><sub><a href="https://x.com/PDyv9gdatT4132">@PDyv9gdatT4132</a> · <a href="usecases/happywan-2130269915731124418.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-26"></a><a href="usecases/happywan-2130454624167678227.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130454624167678227/preview.gif" alt="A long single-pass test with rough edges" width="100%"></a><br><a href="https://x.com/Keeen_EN/status/2130454624167678227"><b>A long single-pass test with rough edges</b></a><br><sub><a href="https://x.com/Keeen_EN">@Keeen_EN</a> · <a href="usecases/happywan-2130454624167678227.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-27"></a><a href="usecases/happywan-2130347759538520373.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130347759538520373/preview.gif" alt="Classroom expressions and envelope contact" width="100%"></a><br><a href="https://x.com/Influencer_2255/status/2130347759538520373"><b>Classroom expressions and envelope contact</b></a><br><sub><a href="https://x.com/Influencer_2255">@Influencer_2255</a> · <a href="usecases/happywan-2130347759538520373.md">Use Case</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a id="case-28"></a><a href="usecases/happywan-2130354625652134361.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130354625652134361/preview.gif" alt="Paper cutouts with a gliding camera" width="100%"></a><br><a href="https://x.com/drinayakhan/status/2130354625652134361"><b>Paper cutouts with a gliding camera</b></a><br><sub><a href="https://x.com/drinayakhan">@drinayakhan</a> · <a href="usecases/happywan-2130354625652134361.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-29"></a><a href="usecases/happywan-2130358131448492482.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130358131448492482/preview.gif" alt="Felt figures collide in stop motion" width="100%"></a><br><a href="https://x.com/lucas_ben_ai/status/2130358131448492482"><b>Felt figures collide in stop motion</b></a><br><sub><a href="https://x.com/lucas_ben_ai">@lucas_ben_ai</a> · <a href="usecases/happywan-2130358131448492482.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-30"></a><a href="usecases/happywan-2130362368056279472.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130362368056279472/preview.gif" alt="Turn a handbag to show its back" width="100%"></a><br><a href="https://x.com/Aiwithzaman/status/2130362368056279472"><b>Turn a handbag to show its back</b></a><br><sub><a href="https://x.com/Aiwithzaman">@Aiwithzaman</a> · <a href="usecases/happywan-2130362368056279472.md">Use Case</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a id="case-31"></a><a href="usecases/happywan-2130363678939824588.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130363678939824588/preview.gif" alt="Track from a corridor to a ballroom" width="100%"></a><br><a href="https://x.com/TommyCalls/status/2130363678939824588"><b>Track from a corridor to a ballroom</b></a><br><sub><a href="https://x.com/TommyCalls">@TommyCalls</a> · <a href="usecases/happywan-2130363678939824588.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-32"></a><a href="usecases/happywan-2130355984094925278.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130355984094925278/preview.gif" alt="Code animation versus generated video" width="100%"></a><br><a href="https://x.com/chetaslua/status/2130355984094925278"><b>Code animation versus generated video</b></a><br><sub><a href="https://x.com/chetaslua">@chetaslua</a> · <a href="usecases/happywan-2130355984094925278.md">Use Case</a></sub></td><td width="33%" valign="top"></td></tr>
+</table>
+
+<a id="production-workflows"></a>
+
+## 🎬 Production Workflows
+
+<table>
+<tr><td width="33%" valign="top"><a id="case-33"></a><a href="usecases/happywan-2130384945474335173.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130384945474335173/preview.gif" alt="Block a scene in Blender with Fable" width="100%"></a><br><a href="https://x.com/mattshumer_/status/2130384945474335173"><b>Block a scene in Blender with Fable</b></a><br><sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · <a href="usecases/happywan-2130384945474335173.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-34"></a><a href="usecases/happywan-2130274309889569048.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130274309889569048/preview.gif" alt="Video as a skate game prototype" width="100%"></a><br><a href="https://x.com/Saccc_c/status/2130274309889569048"><b>Video as a skate game prototype</b></a><br><sub><a href="https://x.com/Saccc_c">@Saccc_c</a> · <a href="usecases/happywan-2130274309889569048.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-35"></a><a href="usecases/happywan-2130499665355575742.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130499665355575742/preview.gif" alt="Split combat and acting across models" width="100%"></a><br><a href="https://x.com/mxvdxn/status/2130499665355575742"><b>Split combat and acting across models</b></a><br><sub><a href="https://x.com/mxvdxn">@mxvdxn</a> · <a href="usecases/happywan-2130499665355575742.md">Use Case</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a id="case-36"></a><a href="usecases/happywan-2130397155688931785.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130397155688931785/preview.gif" alt="Replace elements with fal Recast Pro" width="100%"></a><br><a href="https://x.com/fal/status/2130397155688931785"><b>Replace elements with fal Recast Pro</b></a><br><sub><a href="https://x.com/fal">@fal</a> · <a href="usecases/happywan-2130397155688931785.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-37"></a><a href="usecases/happywan-2130298215920542152.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130298215920542152/preview.gif" alt="Generate four takes from two prompts" width="100%"></a><br><a href="https://x.com/Uncanny_Harry/status/2130298215920542152"><b>Generate four takes from two prompts</b></a><br><sub><a href="https://x.com/Uncanny_Harry">@Uncanny_Harry</a> · <a href="usecases/happywan-2130298215920542152.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-38"></a><a href="usecases/happywan-2130321617901551863.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130321617901551863/preview.gif" alt="Prototype a scene with Claude and MCP" width="100%"></a><br><a href="https://x.com/nrqa__/status/2130321617901551863"><b>Prototype a scene with Claude and MCP</b></a><br><sub><a href="https://x.com/nrqa__">@nrqa__</a> · <a href="usecases/happywan-2130321617901551863.md">Use Case</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a id="case-39"></a><a href="usecases/happywan-2130450636017938684.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130450636017938684/preview.gif" alt="Style study through Claude and Higgsfield" width="100%"></a><br><a href="https://x.com/caesarscales/status/2130450636017938684"><b>Style study through Claude and Higgsfield</b></a><br><sub><a href="https://x.com/caesarscales">@caesarscales</a> · <a href="usecases/happywan-2130450636017938684.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-40"></a><a href="usecases/happywan-2130472597162746229.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130472597162746229/preview.gif" alt="Map outfits and locations to two performers" width="100%"></a><br><a href="https://x.com/ivanka_humeniuk/status/2130472597162746229"><b>Map outfits and locations to two performers</b></a><br><sub><a href="https://x.com/ivanka_humeniuk">@ivanka_humeniuk</a> · <a href="usecases/happywan-2130472597162746229.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-41"></a><a href="usecases/happywan-2130274946517717397.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130274946517717397/preview.gif" alt="Text-only game-style remake" width="100%"></a><br><a href="https://x.com/SSSS_CRYPTOMAN/status/2130274946517717397"><b>Text-only game-style remake</b></a><br><sub><a href="https://x.com/SSSS_CRYPTOMAN">@SSSS_CRYPTOMAN</a> · <a href="usecases/happywan-2130274946517717397.md">Use Case</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a id="case-42"></a><a href="usecases/happywan-2130281897423257987.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130281897423257987/preview.gif" alt="A 45-second story through Pollo MCP" width="100%"></a><br><a href="https://x.com/AiWithYou1/status/2130281897423257987"><b>A 45-second story through Pollo MCP</b></a><br><sub><a href="https://x.com/AiWithYou1">@AiWithYou1</a> · <a href="usecases/happywan-2130281897423257987.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-43"></a><a href="usecases/happywan-2130301382360260749.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130301382360260749/preview.gif" alt="HappyWan-backed DeeVid Quality V5.1" width="100%"></a><br><a href="https://x.com/Deevid_AI/status/2130301382360260749"><b>HappyWan-backed DeeVid Quality V5.1</b></a><br><sub><a href="https://x.com/Deevid_AI">@Deevid_AI</a> · <a href="usecases/happywan-2130301382360260749.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-44"></a><a href="usecases/happywan-2130320900398486011.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130320900398486011/preview.gif" alt="A Blender scene in one Magnific take" width="100%"></a><br><a href="https://x.com/koldo2k/status/2130320900398486011"><b>A Blender scene in one Magnific take</b></a><br><sub><a href="https://x.com/koldo2k">@koldo2k</a> · <a href="usecases/happywan-2130320900398486011.md">Use Case</a></sub></td></tr>
+</table>
+
+<a id="motion-and-effects"></a>
+
+## 🎬 Motion and Effects
+
+<table>
+<tr><td width="33%" valign="top"><a id="case-45"></a><a href="usecases/happywan-2130272031354847465.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130272031354847465/preview.gif" alt="Rooster motion across repeated attempts" width="100%"></a><br><a href="https://x.com/adilinthewild/status/2130272031354847465"><b>Rooster motion across repeated attempts</b></a><br><sub><a href="https://x.com/adilinthewild">@adilinthewild</a> · <a href="usecases/happywan-2130272031354847465.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-46"></a><a href="usecases/happywan-2130274868646268938.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130274868646268938/preview.gif" alt="Transform a city in one shot" width="100%"></a><br><a href="https://x.com/umesh_ai/status/2130274868646268938"><b>Transform a city in one shot</b></a><br><sub><a href="https://x.com/umesh_ai">@umesh_ai</a> · <a href="usecases/happywan-2130274868646268938.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-47"></a><a href="usecases/happywan-2130270440098599174.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130270440098599174/preview.gif" alt="One flying shot through seven settings" width="100%"></a><br><a href="https://x.com/yaohui12138/status/2130270440098599174"><b>One flying shot through seven settings</b></a><br><sub><a href="https://x.com/yaohui12138">@yaohui12138</a> · <a href="usecases/happywan-2130270440098599174.md">Use Case</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a id="case-48"></a><a href="usecases/happywan-2130496793255506291.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130496793255506291/preview.gif" alt="Two character references for action coverage" width="100%"></a><br><a href="https://x.com/Yukai_DaiShikyo/status/2130496793255506291"><b>Two character references for action coverage</b></a><br><sub><a href="https://x.com/Yukai_DaiShikyo">@Yukai_DaiShikyo</a> · <a href="usecases/happywan-2130496793255506291.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-49"></a><a href="usecases/happywan-2130500286976491709.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130500286976491709/preview.gif" alt="Ink-wash motion under moonlight" width="100%"></a><br><a href="https://x.com/omicsan0530/status/2130500286976491709"><b>Ink-wash motion under moonlight</b></a><br><sub><a href="https://x.com/omicsan0530">@omicsan0530</a> · <a href="usecases/happywan-2130500286976491709.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-50"></a><a href="usecases/happywan-2130452199402594546.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130452199402594546/preview.gif" alt="Physics as a long-video test" width="100%"></a><br><a href="https://x.com/heavypulp/status/2130452199402594546"><b>Physics as a long-video test</b></a><br><sub><a href="https://x.com/heavypulp">@heavypulp</a> · <a href="usecases/happywan-2130452199402594546.md">Use Case</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a id="case-51"></a><a href="usecases/happywan-2130364247418839365.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130364247418839365/preview.gif" alt="A snow leopard outruns an avalanche" width="100%"></a><br><a href="https://x.com/YouArtStudio/status/2130364247418839365"><b>A snow leopard outruns an avalanche</b></a><br><sub><a href="https://x.com/YouArtStudio">@YouArtStudio</a> · <a href="usecases/happywan-2130364247418839365.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-52"></a><a href="usecases/happywan-2130269505318469832.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130269505318469832/preview.gif" alt="Football action and slow-motion replay" width="100%"></a><br><a href="https://x.com/Caden_Flux/status/2130269505318469832"><b>Football action and slow-motion replay</b></a><br><sub><a href="https://x.com/Caden_Flux">@Caden_Flux</a> · <a href="usecases/happywan-2130269505318469832.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-53"></a><a href="usecases/happywan-2130369891781742678.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130369891781742678/preview.gif" alt="Cloud battle to volcanic landing" width="100%"></a><br><a href="https://x.com/YouArtStudio/status/2130369891781742678"><b>Cloud battle to volcanic landing</b></a><br><sub><a href="https://x.com/YouArtStudio">@YouArtStudio</a> · <a href="usecases/happywan-2130369891781742678.md">Use Case</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a id="case-54"></a><a href="usecases/happywan-2130271532488204438.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130271532488204438/preview.gif" alt="A news broadcast opens a sci-fi story" width="100%"></a><br><a href="https://x.com/yourPlugAI/status/2130271532488204438"><b>A news broadcast opens a sci-fi story</b></a><br><sub><a href="https://x.com/yourPlugAI">@yourPlugAI</a> · <a href="usecases/happywan-2130271532488204438.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-55"></a><a href="usecases/happywan-2130381888649121808.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130381888649121808/preview.gif" alt="Five six-panel sheets for a mech scene" width="100%"></a><br><a href="https://x.com/bonsaixbt/status/2130381888649121808"><b>Five six-panel sheets for a mech scene</b></a><br><sub><a href="https://x.com/bonsaixbt">@bonsaixbt</a> · <a href="usecases/happywan-2130381888649121808.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-56"></a><a href="usecases/happywan-2130391969541066917.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130391969541066917/preview.gif" alt="Two skaters retain different heights" width="100%"></a><br><a href="https://x.com/luche_whitewing/status/2130391969541066917"><b>Two skaters retain different heights</b></a><br><sub><a href="https://x.com/luche_whitewing">@luche_whitewing</a> · <a href="usecases/happywan-2130391969541066917.md">Use Case</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a id="case-57"></a><a href="usecases/happywan-2130387910570783105.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130387910570783105/preview.gif" alt="Increase speed in a flying race" width="100%"></a><br><a href="https://x.com/AIllusionC/status/2130387910570783105"><b>Increase speed in a flying race</b></a><br><sub><a href="https://x.com/AIllusionC">@AIllusionC</a> · <a href="usecases/happywan-2130387910570783105.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-58"></a><a href="usecases/happywan-2130316529023754289.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130316529023754289/preview.gif" alt="Several fighting styles in one generation" width="100%"></a><br><a href="https://x.com/dVGBP2SIqE55447/status/2130316529023754289"><b>Several fighting styles in one generation</b></a><br><sub><a href="https://x.com/dVGBP2SIqE55447">@dVGBP2SIqE55447</a> · <a href="usecases/happywan-2130316529023754289.md">Use Case</a></sub></td><td width="33%" valign="top"></td></tr>
+</table>
+
+<a id="long-scenes-and-shorts"></a>
+
+## 🎬 Long Scenes and Shorts
+
+<table>
+<tr><td width="33%" valign="top"><a id="case-59"></a><a href="usecases/happywan-2130487170586779898.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130487170586779898/preview.gif" alt="Three references for a sword-school comedy" width="100%"></a><br><a href="https://x.com/happy20250912/status/2130487170586779898"><b>Three references for a sword-school comedy</b></a><br><sub><a href="https://x.com/happy20250912">@happy20250912</a> · <a href="usecases/happywan-2130487170586779898.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-60"></a><a href="usecases/happywan-2130398338034143320.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130398338034143320/preview.gif" alt="Talking parrot as a story reveal" width="100%"></a><br><a href="https://x.com/shishirdotai/status/2130398338034143320"><b>Talking parrot as a story reveal</b></a><br><sub><a href="https://x.com/shishirdotai">@shishirdotai</a> · <a href="usecases/happywan-2130398338034143320.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-61"></a><a href="usecases/happywan-2130366757680611760.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130366757680611760/preview.gif" alt="Voicemail structure for a holiday short" width="100%"></a><br><a href="https://x.com/xIrissy/status/2130366757680611760"><b>Voicemail structure for a holiday short</b></a><br><sub><a href="https://x.com/xIrissy">@xIrissy</a> · <a href="usecases/happywan-2130366757680611760.md">Use Case</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a id="case-62"></a><a href="usecases/happywan-2130277749818605946.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130277749818605946/preview.gif" alt="Keep a car consistent across a trailer" width="100%"></a><br><a href="https://x.com/saniaspeaks_/status/2130277749818605946"><b>Keep a car consistent across a trailer</b></a><br><sub><a href="https://x.com/saniaspeaks_">@saniaspeaks_</a> · <a href="usecases/happywan-2130277749818605946.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-63"></a><a href="usecases/happywan-2130319981288329579.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130319981288329579/preview.gif" alt="Eye contact across racing-scene cuts" width="100%"></a><br><a href="https://x.com/mjlc_ma/status/2130319981288329579"><b>Eye contact across racing-scene cuts</b></a><br><sub><a href="https://x.com/mjlc_ma">@mjlc_ma</a> · <a href="usecases/happywan-2130319981288329579.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-64"></a><a href="usecases/happywan-2130284048232886756.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130284048232886756/preview.gif" alt="Cowgirl continuity in a Prime take" width="100%"></a><br><a href="https://x.com/YaseenK7212/status/2130284048232886756"><b>Cowgirl continuity in a Prime take</b></a><br><sub><a href="https://x.com/YaseenK7212">@YaseenK7212</a> · <a href="usecases/happywan-2130284048232886756.md">Use Case</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a id="case-65"></a><a href="usecases/happywan-2130509167517659409.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130509167517659409/preview.gif" alt="Rice-ball story with dialogue and score" width="100%"></a><br><a href="https://x.com/Kashiko_AIart/status/2130509167517659409"><b>Rice-ball story with dialogue and score</b></a><br><sub><a href="https://x.com/Kashiko_AIart">@Kashiko_AIart</a> · <a href="usecases/happywan-2130509167517659409.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-66"></a><a href="usecases/happywan-2130480678827598082.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130480678827598082/preview.gif" alt="A continuous story in CapCut" width="100%"></a><br><a href="https://x.com/KanaWorks_AI/status/2130480678827598082"><b>A continuous story in CapCut</b></a><br><sub><a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · <a href="usecases/happywan-2130480678827598082.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-67"></a><a href="usecases/happywan-2130320035256185026.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130320035256185026/preview.gif" alt="A beach scene becomes a disaster" width="100%"></a><br><a href="https://x.com/Unclekripto/status/2130320035256185026"><b>A beach scene becomes a disaster</b></a><br><sub><a href="https://x.com/Unclekripto">@Unclekripto</a> · <a href="usecases/happywan-2130320035256185026.md">Use Case</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a id="case-68"></a><a href="usecases/happywan-2130273462409392611.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130273462409392611/preview.gif" alt="A Venice walk becomes a dream" width="100%"></a><br><a href="https://x.com/oggii_0/status/2130273462409392611"><b>A Venice walk becomes a dream</b></a><br><sub><a href="https://x.com/oggii_0">@oggii_0</a> · <a href="usecases/happywan-2130273462409392611.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-69"></a><a href="usecases/happywan-2130460009381372097.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130460009381372097/preview.gif" alt="A seven-second crossing spans a lifetime" width="100%"></a><br><a href="https://x.com/wadda1018/status/2130460009381372097"><b>A seven-second crossing spans a lifetime</b></a><br><sub><a href="https://x.com/wadda1018">@wadda1018</a> · <a href="usecases/happywan-2130460009381372097.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-70"></a><a href="usecases/happywan-2130477319563395082.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130477319563395082/preview.gif" alt="Two image tools feed a short film" width="100%"></a><br><a href="https://x.com/postedgo/status/2130477319563395082"><b>Two image tools feed a short film</b></a><br><sub><a href="https://x.com/postedgo">@postedgo</a> · <a href="usecases/happywan-2130477319563395082.md">Use Case</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a id="case-71"></a><a href="usecases/happywan-2130297594698186759.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130297594698186759/preview.gif" alt="An 1880s character across four settings" width="100%"></a><br><a href="https://x.com/Nurakidah16/status/2130297594698186759"><b>An 1880s character across four settings</b></a><br><sub><a href="https://x.com/Nurakidah16">@Nurakidah16</a> · <a href="usecases/happywan-2130297594698186759.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-72"></a><a href="usecases/happywan-2130290045881913488.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130290045881913488/preview.gif" alt="A stay-at-home dad comedy" width="100%"></a><br><a href="https://x.com/thisismariaa25/status/2130290045881913488"><b>A stay-at-home dad comedy</b></a><br><sub><a href="https://x.com/thisismariaa25">@thisismariaa25</a> · <a href="usecases/happywan-2130290045881913488.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-73"></a><a href="usecases/happywan-2130352147661242704.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130352147661242704/preview.gif" alt="An abandoned mall becomes a disco" width="100%"></a><br><a href="https://x.com/RDX_arXS/status/2130352147661242704"><b>An abandoned mall becomes a disco</b></a><br><sub><a href="https://x.com/RDX_arXS">@RDX_arXS</a> · <a href="usecases/happywan-2130352147661242704.md">Use Case</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a id="case-74"></a><a href="usecases/happywan-2130277286599639141.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130277286599639141/preview.gif" alt="A city-monster montage in 45 seconds" width="100%"></a><br><a href="https://x.com/urcisarci/status/2130277286599639141"><b>A city-monster montage in 45 seconds</b></a><br><sub><a href="https://x.com/urcisarci">@urcisarci</a> · <a href="usecases/happywan-2130277286599639141.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-75"></a><a href="usecases/happywan-2130407077151674580.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130407077151674580/preview.gif" alt="A neon scene from one base image" width="100%"></a><br><a href="https://x.com/ToshiArte/status/2130407077151674580"><b>A neon scene from one base image</b></a><br><sub><a href="https://x.com/ToshiArte">@ToshiArte</a> · <a href="usecases/happywan-2130407077151674580.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-76"></a><a href="usecases/happywan-2130374601729515669.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130374601729515669/preview.gif" alt="A bakery spy story from one prompt" width="100%"></a><br><a href="https://x.com/Rukon__Kholifa/status/2130374601729515669"><b>A bakery spy story from one prompt</b></a><br><sub><a href="https://x.com/Rukon__Kholifa">@Rukon__Kholifa</a> · <a href="usecases/happywan-2130374601729515669.md">Use Case</a></sub></td></tr>
+</table>
+
+<a id="animation-and-characters"></a>
+
+## 🎬 Animation and Characters
+
+<table>
+<tr><td width="33%" valign="top"><a id="case-77"></a><a href="usecases/happywan-2130334350998913486.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130334350998913486/preview.gif" alt="Paper pop-up book in one generation" width="100%"></a><br><a href="https://x.com/xmliisu/status/2130334350998913486"><b>Paper pop-up book in one generation</b></a><br><sub><a href="https://x.com/xmliisu">@xmliisu</a> · <a href="usecases/happywan-2130334350998913486.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-78"></a><a href="usecases/happywan-2130423012608573502.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130423012608573502/preview.gif" alt="Three comic pages to a short film" width="100%"></a><br><a href="https://x.com/hippieh0p/status/2130423012608573502"><b>Three comic pages to a short film</b></a><br><sub><a href="https://x.com/hippieh0p">@hippieh0p</a> · <a href="usecases/happywan-2130423012608573502.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-79"></a><a href="usecases/happywan-2130447511886450972.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130447511886450972/preview.gif" alt="A manga page as animation input" width="100%"></a><br><a href="https://x.com/manganow_ai/status/2130447511886450972"><b>A manga page as animation input</b></a><br><sub><a href="https://x.com/manganow_ai">@manganow_ai</a> · <a href="usecases/happywan-2130447511886450972.md">Use Case</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a id="case-80"></a><a href="usecases/happywan-2130401791309402148.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130401791309402148/preview.gif" alt="Animate a manga ending" width="100%"></a><br><a href="https://x.com/EHuanglu/status/2130401791309402148"><b>Animate a manga ending</b></a><br><sub><a href="https://x.com/EHuanglu">@EHuanglu</a> · <a href="usecases/happywan-2130401791309402148.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-81"></a><a href="usecases/happywan-2130281775704523129.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130281775704523129/preview.gif" alt="Mixed-media animation with Runway" width="100%"></a><br><a href="https://x.com/Artedeingenio/status/2130281775704523129"><b>Mixed-media animation with Runway</b></a><br><sub><a href="https://x.com/Artedeingenio">@Artedeingenio</a> · <a href="usecases/happywan-2130281775704523129.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-82"></a><a href="usecases/happywan-2130425377071710693.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130425377071710693/preview.gif" alt="Two-model anime short Nezuku" width="100%"></a><br><a href="https://x.com/Agonyframe/status/2130425377071710693"><b>Two-model anime short Nezuku</b></a><br><sub><a href="https://x.com/Agonyframe">@Agonyframe</a> · <a href="usecases/happywan-2130425377071710693.md">Use Case</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a id="case-83"></a><a href="usecases/happywan-2130490975290368418.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130490975290368418/preview.gif" alt="Moss and glass droplets in animation" width="100%"></a><br><a href="https://x.com/Kashiko_AIart/status/2130490975290368418"><b>Moss and glass droplets in animation</b></a><br><sub><a href="https://x.com/Kashiko_AIart">@Kashiko_AIart</a> · <a href="usecases/happywan-2130490975290368418.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-84"></a><a href="usecases/happywan-2130268155868275132.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130268155868275132/preview.gif" alt="One generation for a neighborhood blackout" width="100%"></a><br><a href="https://x.com/xIrissy/status/2130268155868275132"><b>One generation for a neighborhood blackout</b></a><br><sub><a href="https://x.com/xIrissy">@xIrissy</a> · <a href="usecases/happywan-2130268155868275132.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-85"></a><a href="usecases/happywan-2130401893105205483.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130401893105205483/preview.gif" alt="Introduce an original character with references" width="100%"></a><br><a href="https://x.com/RoselieProject/status/2130401893105205483"><b>Introduce an original character with references</b></a><br><sub><a href="https://x.com/RoselieProject">@RoselieProject</a> · <a href="usecases/happywan-2130401893105205483.md">Use Case</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a id="case-86"></a><a href="usecases/happywan-2130414210127712761.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130414210127712761/preview.gif" alt="Orbit around a character and a penguin" width="100%"></a><br><a href="https://x.com/yourself_life/status/2130414210127712761"><b>Orbit around a character and a penguin</b></a><br><sub><a href="https://x.com/yourself_life">@yourself_life</a> · <a href="usecases/happywan-2130414210127712761.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-87"></a><a href="usecases/happywan-2130293416215052761.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130293416215052761/preview.gif" alt="Repairing a wing in an animated short" width="100%"></a><br><a href="https://x.com/BaneBabs/status/2130293416215052761"><b>Repairing a wing in an animated short</b></a><br><sub><a href="https://x.com/BaneBabs">@BaneBabs</a> · <a href="usecases/happywan-2130293416215052761.md">Use Case</a></sub></td><td width="33%" valign="top"></td></tr>
+</table>
+
+<a id="ads-and-ugc"></a>
+
+## 🎬 Ads and UGC
+
+<table>
+<tr><td width="33%" valign="top"><a id="case-88"></a><a href="usecases/happywan-2130320536743845889.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130320536743845889/preview.gif" alt="Build a podcast-style ad set" width="100%"></a><br><a href="https://x.com/simonecanciello/status/2130320536743845889"><b>Build a podcast-style ad set</b></a><br><sub><a href="https://x.com/simonecanciello">@simonecanciello</a> · <a href="usecases/happywan-2130320536743845889.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-89"></a><a href="usecases/happywan-2130312410951037336.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130312410951037336/preview.gif" alt="Product photos to a creator-style ad" width="100%"></a><br><a href="https://x.com/heyrobinai/status/2130312410951037336"><b>Product photos to a creator-style ad</b></a><br><sub><a href="https://x.com/heyrobinai">@heyrobinai</a> · <a href="usecases/happywan-2130312410951037336.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-90"></a><a href="usecases/happywan-2130277947974270981.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130277947974270981/preview.gif" alt="Pizza delivery as an action ad" width="100%"></a><br><a href="https://x.com/ShamiWeb3/status/2130277947974270981"><b>Pizza delivery as an action ad</b></a><br><sub><a href="https://x.com/ShamiWeb3">@ShamiWeb3</a> · <a href="usecases/happywan-2130277947974270981.md">Use Case</a></sub></td></tr>
+</table>
+
+<a id="voice-and-performance"></a>
+
+## 🎬 Voice and Performance
+
+<table>
+<tr><td width="33%" valign="top"><a id="case-91"></a><a href="usecases/happywan-2130335861116108948.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130335861116108948/preview.gif" alt="Japanese dialogue and reaction shots" width="100%"></a><br><a href="https://x.com/shishirdotai/status/2130335861116108948"><b>Japanese dialogue and reaction shots</b></a><br><sub><a href="https://x.com/shishirdotai">@shishirdotai</a> · <a href="usecases/happywan-2130335861116108948.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-92"></a><a href="usecases/happywan-2130484726742090035.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130484726742090035/preview.gif" alt="Gangster dialogue and sofa clipping" width="100%"></a><br><a href="https://x.com/studio_oneroom/status/2130484726742090035"><b>Gangster dialogue and sofa clipping</b></a><br><sub><a href="https://x.com/studio_oneroom">@studio_oneroom</a> · <a href="usecases/happywan-2130484726742090035.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-93"></a><a href="usecases/happywan-2130437268066402438.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130437268066402438/preview.gif" alt="MP3 voice reference and lip sync" width="100%"></a><br><a href="https://x.com/anonenonenonene/status/2130437268066402438"><b>MP3 voice reference and lip sync</b></a><br><sub><a href="https://x.com/anonenonenonene">@anonenonenonene</a> · <a href="usecases/happywan-2130437268066402438.md">Use Case</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a id="case-94"></a><a href="usecases/happywan-2130382196003295728.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130382196003295728/preview.gif" alt="Fishman music video lip sync" width="100%"></a><br><a href="https://x.com/CaptainHaHaa/status/2130382196003295728"><b>Fishman music video lip sync</b></a><br><sub><a href="https://x.com/CaptainHaHaa">@CaptainHaHaa</a> · <a href="usecases/happywan-2130382196003295728.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-95"></a><a href="usecases/happywan-2130284199588298980.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130284199588298980/preview.gif" alt="Widescreen close-ups with a voice reference" width="100%"></a><br><a href="https://x.com/ai_bl_universe/status/2130284199588298980"><b>Widescreen close-ups with a voice reference</b></a><br><sub><a href="https://x.com/ai_bl_universe">@ai_bl_universe</a> · <a href="usecases/happywan-2130284199588298980.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-96"></a><a href="usecases/happywan-2130422181486027245.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130422181486027245/preview.gif" alt="Dance formation and costume placement" width="100%"></a><br><a href="https://x.com/egachan_ceao/status/2130422181486027245"><b>Dance formation and costume placement</b></a><br><sub><a href="https://x.com/egachan_ceao">@egachan_ceao</a> · <a href="usecases/happywan-2130422181486027245.md">Use Case</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a id="case-97"></a><a href="usecases/happywan-2130464343297044937.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130464343297044937/preview.gif" alt="Replace a generated sound-effects track" width="100%"></a><br><a href="https://x.com/PDyv9gdatT4132/status/2130464343297044937"><b>Replace a generated sound-effects track</b></a><br><sub><a href="https://x.com/PDyv9gdatT4132">@PDyv9gdatT4132</a> · <a href="usecases/happywan-2130464343297044937.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-98"></a><a href="usecases/happywan-2130350321700356252.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130350321700356252/preview.gif" alt="A dance kick on the beat" width="100%"></a><br><a href="https://x.com/navi_Ai2/status/2130350321700356252"><b>A dance kick on the beat</b></a><br><sub><a href="https://x.com/navi_Ai2">@navi_Ai2</a> · <a href="usecases/happywan-2130350321700356252.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-99"></a><a href="usecases/happywan-2130347469204844645.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130347469204844645/preview.gif" alt="Restage a reference dance" width="100%"></a><br><a href="https://x.com/miiarosee7/status/2130347469204844645"><b>Restage a reference dance</b></a><br><sub><a href="https://x.com/miiarosee7">@miiarosee7</a> · <a href="usecases/happywan-2130347469204844645.md">Use Case</a></sub></td></tr>
+<tr><td width="33%" valign="top"><a id="case-100"></a><a href="usecases/happywan-2130293156193439974.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130293156193439974/preview.gif" alt="A character says to go ahead" width="100%"></a><br><a href="https://x.com/LioraSolveil/status/2130293156193439974"><b>A character says to go ahead</b></a><br><sub><a href="https://x.com/LioraSolveil">@LioraSolveil</a> · <a href="usecases/happywan-2130293156193439974.md">Use Case</a></sub></td><td width="33%" valign="top"><a id="case-101"></a><a href="usecases/happywan-2130291175882113465.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130291175882113465/preview.gif" alt="Twenty seconds with one voice reference" width="100%"></a><br><a href="https://x.com/stn_aicreator/status/2130291175882113465"><b>Twenty seconds with one voice reference</b></a><br><sub><a href="https://x.com/stn_aicreator">@stn_aicreator</a> · <a href="usecases/happywan-2130291175882113465.md">Use Case</a></sub></td><td width="33%" valign="top"></td></tr>
+</table>
+
+<a id="related-repositories"></a>
+## Related Repositories
+
+- [Alibaba Cloud HappyWan](https://github.com/AlibabaCloud-Official/HappyWan)
+
+## Previous Happy Horse 1.0 edition
+
+The earlier Happy Horse 1.0 material is available at its original commit.
+
+<a id="happy-horse-10"></a>
+<a id="table-of-contents"></a>
+<a id="api-quick-start"></a>
+<a id="model-comparison-overview"></a>
+<a id="video-sample-gallery"></a>
+<a id="creation-guide"></a>
+<a id="prompt-formula"></a>
+<a id="first-frame-vs-reference-image-to-video"></a>
+<a id="input-specs-by-mode"></a>
+<a id="practical-tips"></a>
+<a id="text-to-video"></a>
+<a id="first-frame-image-to-video"></a>
+<a id="reference-image-to-video"></a>
+<a id="video-editing"></a>
+<a id="common-use-cases"></a>
+<a id="running-the-scripts"></a>
+<a id="requirements"></a>
+<a id="setup"></a>
+<a id="commands"></a>
+<a id="trending-context--community-signals"></a>
+<a id="happy-horse-10-benchmarks"></a>
+<a id="faq"></a>
+<a id="is-this-an-official-happy-horse-repository"></a>
+<a id="is-happy-horse-10-open-source"></a>
+<a id="is-there-an-official-website-or-official-try-it-link"></a>
+<a id="is-happy-horse-really-better-than-seedance-20"></a>
+<a id="why-are-so-many-people-talking-about-alibaba"></a>
+<a id="why-does-reddit-matter-if-x-is-bigger"></a>
+<a id="how-do-i-use-the-comparison-scripts"></a>
+<a id="which-model-should-i-use"></a>
+<a id="disclaimer"></a>
+
+[Previous Happy Horse 1.0 edition](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md)
+
+- [Happy Horse 1.0](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#happy-horse-10)
+- [Table of Contents](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#table-of-contents)
+- [API Quick Start](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#api-quick-start)
+- [Model Comparison Overview](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#model-comparison-overview)
+- [Video Sample Gallery](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#video-sample-gallery)
+- [Creation Guide](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#creation-guide)
+- [Prompt Formula](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#prompt-formula)
+- [First-frame vs Reference Image-to-Video](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#first-frame-vs-reference-image-to-video)
+- [Input Specs by Mode](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#input-specs-by-mode)
+- [Practical Tips](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#practical-tips)
+- [Text-to-Video](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#text-to-video)
+- [First-frame Image-to-Video](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#first-frame-image-to-video)
+- [Reference Image-to-Video](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#reference-image-to-video)
+- [Video Editing](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#video-editing)
+- [Common Use Cases](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#common-use-cases)
+- [Running the Scripts](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#running-the-scripts)
+- [Requirements](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#requirements)
+- [Setup](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#setup)
+- [Commands](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#commands)
+- [Trending Context & Community Signals](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#trending-context--community-signals)
+- [Happy Horse 1.0 Benchmarks](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#happy-horse-10-benchmarks)
+- [FAQ](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#faq)
+- [Is this an official Happy Horse repository?](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#is-this-an-official-happy-horse-repository)
+- [Is Happy Horse 1.0 open source?](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#is-happy-horse-10-open-source)
+- [Is there an official website or official try-it link?](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#is-there-an-official-website-or-official-try-it-link)
+- [Is Happy Horse really better than Seedance 2.0?](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#is-happy-horse-really-better-than-seedance-20)
+- [Why are so many people talking about Alibaba?](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#why-are-so-many-people-talking-about-alibaba)
+- [Why does Reddit matter if X is bigger?](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#why-does-reddit-matter-if-x-is-bigger)
+- [How do I use the comparison scripts?](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#how-do-i-use-the-comparison-scripts)
+- [Which model should I use?](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#which-model-should-i-use)
+- [Disclaimer](https://github.com/EvoLinkAI/happyhorse-1.0/blob/2dc3b78a1539d96e8e4725713eed160e1f255ee8/README.md#disclaimer)
+
+<a id="acknowledge"></a>
+## 🙏 Acknowledge
+
+Thanks to the creators who shared their work.
+
+[@liluocheng13](https://x.com/liluocheng13), [@zzhan8](https://x.com/zzhan8), [@8bit_e](https://x.com/8bit_e), [@Kaitoo_AI](https://x.com/Kaitoo_AI), [@Just_sharon7](https://x.com/Just_sharon7), [@AiwillsExpert](https://x.com/AiwillsExpert), [@Vivienn1145](https://x.com/Vivienn1145), [@VictoriaBlddd](https://x.com/VictoriaBlddd), [@theanu_Sayss](https://x.com/theanu_Sayss), [@iam_mian7](https://x.com/iam_mian7), [@itx_elysia](https://x.com/itx_elysia), [@Scenario_gg](https://x.com/Scenario_gg), [@iX00AI](https://x.com/iX00AI), [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9), [@Xiemaimai610](https://x.com/Xiemaimai610), [@0xInk_](https://x.com/0xInk_), [@pie_highsugar](https://x.com/pie_highsugar), [@MukiTanaka](https://x.com/MukiTanaka), [@AIwithkhan](https://x.com/AIwithkhan), [@ClassicsTop](https://x.com/ClassicsTop), [@chrisguyot](https://x.com/chrisguyot), [@neko_suno0908](https://x.com/neko_suno0908), [@szounft](https://x.com/szounft), [@liyue_ai](https://x.com/liyue_ai), [@PDyv9gdatT4132](https://x.com/PDyv9gdatT4132), [@Keeen_EN](https://x.com/Keeen_EN), [@Influencer_2255](https://x.com/Influencer_2255), [@drinayakhan](https://x.com/drinayakhan), [@lucas_ben_ai](https://x.com/lucas_ben_ai), [@Aiwithzaman](https://x.com/Aiwithzaman), [@TommyCalls](https://x.com/TommyCalls), [@chetaslua](https://x.com/chetaslua), [@mattshumer_](https://x.com/mattshumer_), [@Saccc_c](https://x.com/Saccc_c), [@mxvdxn](https://x.com/mxvdxn), [@fal](https://x.com/fal), [@Uncanny_Harry](https://x.com/Uncanny_Harry), [@nrqa__](https://x.com/nrqa__), [@caesarscales](https://x.com/caesarscales), [@ivanka_humeniuk](https://x.com/ivanka_humeniuk), [@SSSS_CRYPTOMAN](https://x.com/SSSS_CRYPTOMAN), [@AiWithYou1](https://x.com/AiWithYou1), [@Deevid_AI](https://x.com/Deevid_AI), [@koldo2k](https://x.com/koldo2k), [@adilinthewild](https://x.com/adilinthewild), [@umesh_ai](https://x.com/umesh_ai), [@yaohui12138](https://x.com/yaohui12138), [@Yukai_DaiShikyo](https://x.com/Yukai_DaiShikyo), [@omicsan0530](https://x.com/omicsan0530), [@heavypulp](https://x.com/heavypulp), [@YouArtStudio](https://x.com/YouArtStudio), [@Caden_Flux](https://x.com/Caden_Flux), [@yourPlugAI](https://x.com/yourPlugAI), [@bonsaixbt](https://x.com/bonsaixbt), [@luche_whitewing](https://x.com/luche_whitewing), [@AIllusionC](https://x.com/AIllusionC), [@dVGBP2SIqE55447](https://x.com/dVGBP2SIqE55447), [@happy20250912](https://x.com/happy20250912), [@shishirdotai](https://x.com/shishirdotai), [@xIrissy](https://x.com/xIrissy), [@saniaspeaks_](https://x.com/saniaspeaks_), [@mjlc_ma](https://x.com/mjlc_ma), [@YaseenK7212](https://x.com/YaseenK7212), [@Kashiko_AIart](https://x.com/Kashiko_AIart), [@KanaWorks_AI](https://x.com/KanaWorks_AI), [@Unclekripto](https://x.com/Unclekripto), [@oggii_0](https://x.com/oggii_0), [@wadda1018](https://x.com/wadda1018), [@postedgo](https://x.com/postedgo), [@Nurakidah16](https://x.com/Nurakidah16), [@thisismariaa25](https://x.com/thisismariaa25), [@RDX_arXS](https://x.com/RDX_arXS), [@urcisarci](https://x.com/urcisarci), [@ToshiArte](https://x.com/ToshiArte), [@Rukon__Kholifa](https://x.com/Rukon__Kholifa), [@xmliisu](https://x.com/xmliisu), [@hippieh0p](https://x.com/hippieh0p), [@manganow_ai](https://x.com/manganow_ai), [@EHuanglu](https://x.com/EHuanglu), [@Artedeingenio](https://x.com/Artedeingenio), [@Agonyframe](https://x.com/Agonyframe), [@RoselieProject](https://x.com/RoselieProject), [@yourself_life](https://x.com/yourself_life), [@BaneBabs](https://x.com/BaneBabs), [@simonecanciello](https://x.com/simonecanciello), [@heyrobinai](https://x.com/heyrobinai), [@ShamiWeb3](https://x.com/ShamiWeb3), [@studio_oneroom](https://x.com/studio_oneroom), [@anonenonenonene](https://x.com/anonenonenonene), [@CaptainHaHaa](https://x.com/CaptainHaHaa), [@ai_bl_universe](https://x.com/ai_bl_universe), [@egachan_ceao](https://x.com/egachan_ceao), [@navi_Ai2](https://x.com/navi_Ai2), [@miiarosee7](https://x.com/miiarosee7), [@LioraSolveil](https://x.com/LioraSolveil), [@stn_aicreator](https://x.com/stn_aicreator), [@BaronAI_](https://x.com/BaronAI_), [@zachkry_](https://x.com/zachkry_), [@SiffaAi](https://x.com/SiffaAi), [@AlexM12jx](https://x.com/AlexM12jx), [@jji1jj](https://x.com/jji1jj), [@Rosey_watson](https://x.com/Rosey_watson), [@LiamEtherson](https://x.com/LiamEtherson), [@MrJeff_Ai](https://x.com/MrJeff_Ai)
+
+Please open an issue if a credit or source link needs correction.
+
+
+## Star History
+
+[![Star History](https://api.star-history.com/svg?repos=EvoLinkAI/happyhorse-1.0&type=Date)](https://star-history.com/#EvoLinkAI/happyhorse-1.0&Date)

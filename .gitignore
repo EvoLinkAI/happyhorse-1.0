@@ -17,3 +17,13 @@
 !/localized-timelines/source-map-timeline.ja.jpg
 !/localized-timelines/source-map-timeline.ko.jpg
 !/localized-timelines/source-map-timeline.zh-CN.jpg
+!/README_*.md
+!/CONTRIBUTING.md
+!/CODE_OF_CONDUCT.md
+!/SECURITY.md
+!/usecases/
+!/data/
+!/docs/
+!/.github/
+/.github/*
+!/.github/PULL_REQUEST_TEMPLATE.md

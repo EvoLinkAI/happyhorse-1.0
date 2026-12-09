@@ -1,0 +1,1972 @@
+{
+  "schema_version": 1,
+  "layout": "video-gallery",
+  "shape": "usecase",
+  "categories": [
+    "comparisons-and-tests",
+    "production-workflows",
+    "motion-and-effects",
+    "long-scenes-and-shorts",
+    "animation-and-characters",
+    "ads-and-ugc",
+    "voice-and-performance"
+  ],
+  "cases": [
+    {
+      "number": 1,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130275709298036959",
+      "source": "https://x.com/liluocheng13/status/2130275709298036959",
+      "author": "https://x.com/liluocheng13",
+      "handle": "liluocheng13",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130275709298036959/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130275709298036959/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130275709298036959/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130288285239099633",
+      "source": "https://x.com/zzhan8/status/2130288285239099633",
+      "author": "https://x.com/zzhan8",
+      "handle": "zzhan8",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130288285239099633/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130288285239099633/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130288285239099633/01.mp4"
+        },
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130288285239099633/02-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130288285239099633/02.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 3,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130462187365748847",
+      "source": "https://x.com/8bit_e/status/2130462187365748847",
+      "author": "https://x.com/8bit_e",
+      "handle": "8bit_e",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130462187365748847/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130462187365748847/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130462187365748847/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Limit",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 4,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130498557178470795",
+      "source": "https://x.com/Kaitoo_AI/status/2130498557178470795",
+      "author": "https://x.com/Kaitoo_AI",
+      "handle": "Kaitoo_AI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130498557178470795/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130498557178470795/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130498557178470795/01.mp4"
+        },
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130498557178470795/02-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130498557178470795/02.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 5,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130349595830239512",
+      "source": "https://x.com/Just_sharon7/status/2130349595830239512",
+      "author": "https://x.com/Just_sharon7",
+      "handle": "Just_sharon7",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130349595830239512/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130349595830239512/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130349595830239512/01.mp4"
+        },
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130349595830239512/02-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130349595830239512/02.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 6,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130374069745017315",
+      "source": "https://x.com/AiwillsExpert/status/2130374069745017315",
+      "author": "https://x.com/AiwillsExpert",
+      "handle": "AiwillsExpert",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130374069745017315/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130374069745017315/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130374069745017315/01.mp4"
+        },
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130374069745017315/02-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130374069745017315/02.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 7,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130347726131110230",
+      "source": "https://x.com/Vivienn1145/status/2130347726131110230",
+      "author": "https://x.com/Vivienn1145",
+      "handle": "Vivienn1145",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130347726131110230/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130347726131110230/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130347726131110230/01.mp4"
+        },
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130347726131110230/02-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130347726131110230/02.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 8,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130357770138611925",
+      "source": "https://x.com/VictoriaBlddd/status/2130357770138611925",
+      "author": "https://x.com/VictoriaBlddd",
+      "handle": "VictoriaBlddd",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130357770138611925/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130357770138611925/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130357770138611925/01.mp4"
+        },
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130357770138611925/02-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130357770138611925/02.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 9,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130343372858552509",
+      "source": "https://x.com/theanu_Sayss/status/2130343372858552509",
+      "author": "https://x.com/theanu_Sayss",
+      "handle": "theanu_Sayss",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130343372858552509/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130343372858552509/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130343372858552509/01.mp4"
+        },
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130343372858552509/02-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130343372858552509/02.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 10,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130342095588122643",
+      "source": "https://x.com/iam_mian7/status/2130342095588122643",
+      "author": "https://x.com/iam_mian7",
+      "handle": "iam_mian7",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130342095588122643/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130342095588122643/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130342095588122643/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 11,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130351641652293905",
+      "source": "https://x.com/itx_elysia/status/2130351641652293905",
+      "author": "https://x.com/itx_elysia",
+      "handle": "itx_elysia",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130351641652293905/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130351641652293905/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130351641652293905/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 12,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130281158747333016",
+      "source": "https://x.com/Scenario_gg/status/2130281158747333016",
+      "author": "https://x.com/Scenario_gg",
+      "handle": "Scenario_gg",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130281158747333016/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130281158747333016/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130281158747333016/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 13,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130431329435263142",
+      "source": "https://x.com/iX00AI/status/2130431329435263142",
+      "author": "https://x.com/iX00AI",
+      "handle": "iX00AI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130431329435263142/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130431329435263142/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130431329435263142/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 14,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130418390863098154",
+      "source": "https://x.com/a0mUYucgm3JTJp9/status/2130418390863098154",
+      "author": "https://x.com/a0mUYucgm3JTJp9",
+      "handle": "a0mUYucgm3JTJp9",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130418390863098154/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130418390863098154/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130418390863098154/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Limit",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 15,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130459691407102089",
+      "source": "https://x.com/Xiemaimai610/status/2130459691407102089",
+      "author": "https://x.com/Xiemaimai610",
+      "handle": "Xiemaimai610",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130459691407102089/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130459691407102089/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130459691407102089/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Limit",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 16,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130305175231627474",
+      "source": "https://x.com/0xInk_/status/2130305175231627474",
+      "author": "https://x.com/0xInk_",
+      "handle": "0xInk_",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130305175231627474/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130305175231627474/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130305175231627474/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Limit",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 17,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130325511977251013",
+      "source": "https://x.com/pie_highsugar/status/2130325511977251013",
+      "author": "https://x.com/pie_highsugar",
+      "handle": "pie_highsugar",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130325511977251013/01.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130325511977251013/01.jpg"
+      ],
+      "type": "Limit",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 18,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130441263035867434",
+      "source": "https://x.com/MukiTanaka/status/2130441263035867434",
+      "author": "https://x.com/MukiTanaka",
+      "handle": "MukiTanaka",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130441263035867434/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130441263035867434/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130441263035867434/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Limit",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 19,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130307570166599680",
+      "source": "https://x.com/AIwithkhan/status/2130307570166599680",
+      "author": "https://x.com/AIwithkhan",
+      "handle": "AIwithkhan",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130307570166599680/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130307570166599680/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130307570166599680/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 20,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130276054791274558",
+      "source": "https://x.com/ClassicsTop/status/2130276054791274558",
+      "author": "https://x.com/ClassicsTop",
+      "handle": "ClassicsTop",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130276054791274558/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130276054791274558/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130276054791274558/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Limit",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 21,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130344512010486002",
+      "source": "https://x.com/chrisguyot/status/2130344512010486002",
+      "author": "https://x.com/chrisguyot",
+      "handle": "chrisguyot",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130344512010486002/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130344512010486002/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130344512010486002/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 22,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130323657872511211",
+      "source": "https://x.com/neko_suno0908/status/2130323657872511211",
+      "author": "https://x.com/neko_suno0908",
+      "handle": "neko_suno0908",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130323657872511211/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130323657872511211/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130323657872511211/01.mp4"
+        },
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130323657872511211/02-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130323657872511211/02.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 23,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130310712954396722",
+      "source": "https://x.com/szounft/status/2130310712954396722",
+      "author": "https://x.com/szounft",
+      "handle": "szounft",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130310712954396722/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130310712954396722/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130310712954396722/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 24,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130283000298697092",
+      "source": "https://x.com/liyue_ai/status/2130283000298697092",
+      "author": "https://x.com/liyue_ai",
+      "handle": "liyue_ai",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130283000298697092/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130283000298697092/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130283000298697092/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 25,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130269915731124418",
+      "source": "https://x.com/PDyv9gdatT4132/status/2130269915731124418",
+      "author": "https://x.com/PDyv9gdatT4132",
+      "handle": "PDyv9gdatT4132",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130269915731124418/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130269915731124418/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130269915731124418/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Limit",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 26,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130454624167678227",
+      "source": "https://x.com/Keeen_EN/status/2130454624167678227",
+      "author": "https://x.com/Keeen_EN",
+      "handle": "Keeen_EN",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130454624167678227/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130454624167678227/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130454624167678227/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Limit",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 27,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130347759538520373",
+      "source": "https://x.com/Influencer_2255/status/2130347759538520373",
+      "author": "https://x.com/Influencer_2255",
+      "handle": "Influencer_2255",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130347759538520373/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130347759538520373/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130347759538520373/01.mp4"
+        },
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130347759538520373/02-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130347759538520373/02.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 28,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130354625652134361",
+      "source": "https://x.com/drinayakhan/status/2130354625652134361",
+      "author": "https://x.com/drinayakhan",
+      "handle": "drinayakhan",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130354625652134361/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130354625652134361/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130354625652134361/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 29,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130358131448492482",
+      "source": "https://x.com/lucas_ben_ai/status/2130358131448492482",
+      "author": "https://x.com/lucas_ben_ai",
+      "handle": "lucas_ben_ai",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130358131448492482/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130358131448492482/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130358131448492482/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 30,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130362368056279472",
+      "source": "https://x.com/Aiwithzaman/status/2130362368056279472",
+      "author": "https://x.com/Aiwithzaman",
+      "handle": "Aiwithzaman",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130362368056279472/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130362368056279472/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130362368056279472/01.mp4"
+        },
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130362368056279472/02-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130362368056279472/02.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 31,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130363678939824588",
+      "source": "https://x.com/TommyCalls/status/2130363678939824588",
+      "author": "https://x.com/TommyCalls",
+      "handle": "TommyCalls",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130363678939824588/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130363678939824588/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130363678939824588/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 32,
+      "category": "comparisons-and-tests",
+      "slug": "happywan-2130355984094925278",
+      "source": "https://x.com/chetaslua/status/2130355984094925278",
+      "author": "https://x.com/chetaslua",
+      "handle": "chetaslua",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130355984094925278/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130355984094925278/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130355984094925278/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 33,
+      "category": "production-workflows",
+      "slug": "happywan-2130384945474335173",
+      "source": "https://x.com/mattshumer_/status/2130384945474335173",
+      "author": "https://x.com/mattshumer_",
+      "handle": "mattshumer_",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130384945474335173/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130384945474335173/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130384945474335173/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Tutorial",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 34,
+      "category": "production-workflows",
+      "slug": "happywan-2130274309889569048",
+      "source": "https://x.com/Saccc_c/status/2130274309889569048",
+      "author": "https://x.com/Saccc_c",
+      "handle": "Saccc_c",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130274309889569048/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130274309889569048/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130274309889569048/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Tutorial",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 35,
+      "category": "production-workflows",
+      "slug": "happywan-2130499665355575742",
+      "source": "https://x.com/mxvdxn/status/2130499665355575742",
+      "author": "https://x.com/mxvdxn",
+      "handle": "mxvdxn",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130499665355575742/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130499665355575742/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130499665355575742/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Tutorial",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 36,
+      "category": "production-workflows",
+      "slug": "happywan-2130397155688931785",
+      "source": "https://x.com/fal/status/2130397155688931785",
+      "author": "https://x.com/fal",
+      "handle": "fal",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130397155688931785/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130397155688931785/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130397155688931785/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 37,
+      "category": "production-workflows",
+      "slug": "happywan-2130298215920542152",
+      "source": "https://x.com/Uncanny_Harry/status/2130298215920542152",
+      "author": "https://x.com/Uncanny_Harry",
+      "handle": "Uncanny_Harry",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130298215920542152/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130298215920542152/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130298215920542152/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Tutorial",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 38,
+      "category": "production-workflows",
+      "slug": "happywan-2130321617901551863",
+      "source": "https://x.com/nrqa__/status/2130321617901551863",
+      "author": "https://x.com/nrqa__",
+      "handle": "nrqa__",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130321617901551863/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130321617901551863/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130321617901551863/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 39,
+      "category": "production-workflows",
+      "slug": "happywan-2130450636017938684",
+      "source": "https://x.com/caesarscales/status/2130450636017938684",
+      "author": "https://x.com/caesarscales",
+      "handle": "caesarscales",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130450636017938684/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130450636017938684/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130450636017938684/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Tutorial",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 40,
+      "category": "production-workflows",
+      "slug": "happywan-2130472597162746229",
+      "source": "https://x.com/ivanka_humeniuk/status/2130472597162746229",
+      "author": "https://x.com/ivanka_humeniuk",
+      "handle": "ivanka_humeniuk",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130472597162746229/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130472597162746229/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130472597162746229/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Tutorial",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 41,
+      "category": "production-workflows",
+      "slug": "happywan-2130274946517717397",
+      "source": "https://x.com/SSSS_CRYPTOMAN/status/2130274946517717397",
+      "author": "https://x.com/SSSS_CRYPTOMAN",
+      "handle": "SSSS_CRYPTOMAN",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130274946517717397/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130274946517717397/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130274946517717397/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 42,
+      "category": "production-workflows",
+      "slug": "happywan-2130281897423257987",
+      "source": "https://x.com/AiWithYou1/status/2130281897423257987",
+      "author": "https://x.com/AiWithYou1",
+      "handle": "AiWithYou1",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130281897423257987/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130281897423257987/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130281897423257987/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 43,
+      "category": "production-workflows",
+      "slug": "happywan-2130301382360260749",
+      "source": "https://x.com/Deevid_AI/status/2130301382360260749",
+      "author": "https://x.com/Deevid_AI",
+      "handle": "Deevid_AI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130301382360260749/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130301382360260749/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130301382360260749/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 44,
+      "category": "production-workflows",
+      "slug": "happywan-2130320900398486011",
+      "source": "https://x.com/koldo2k/status/2130320900398486011",
+      "author": "https://x.com/koldo2k",
+      "handle": "koldo2k",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130320900398486011/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130320900398486011/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130320900398486011/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 45,
+      "category": "motion-and-effects",
+      "slug": "happywan-2130272031354847465",
+      "source": "https://x.com/adilinthewild/status/2130272031354847465",
+      "author": "https://x.com/adilinthewild",
+      "handle": "adilinthewild",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130272031354847465/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130272031354847465/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130272031354847465/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Limit",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 46,
+      "category": "motion-and-effects",
+      "slug": "happywan-2130274868646268938",
+      "source": "https://x.com/umesh_ai/status/2130274868646268938",
+      "author": "https://x.com/umesh_ai",
+      "handle": "umesh_ai",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130274868646268938/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130274868646268938/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130274868646268938/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 47,
+      "category": "motion-and-effects",
+      "slug": "happywan-2130270440098599174",
+      "source": "https://x.com/yaohui12138/status/2130270440098599174",
+      "author": "https://x.com/yaohui12138",
+      "handle": "yaohui12138",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130270440098599174/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130270440098599174/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130270440098599174/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 48,
+      "category": "motion-and-effects",
+      "slug": "happywan-2130496793255506291",
+      "source": "https://x.com/Yukai_DaiShikyo/status/2130496793255506291",
+      "author": "https://x.com/Yukai_DaiShikyo",
+      "handle": "Yukai_DaiShikyo",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130496793255506291/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130496793255506291/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130496793255506291/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 49,
+      "category": "motion-and-effects",
+      "slug": "happywan-2130500286976491709",
+      "source": "https://x.com/omicsan0530/status/2130500286976491709",
+      "author": "https://x.com/omicsan0530",
+      "handle": "omicsan0530",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130500286976491709/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130500286976491709/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130500286976491709/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 50,
+      "category": "motion-and-effects",
+      "slug": "happywan-2130452199402594546",
+      "source": "https://x.com/heavypulp/status/2130452199402594546",
+      "author": "https://x.com/heavypulp",
+      "handle": "heavypulp",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130452199402594546/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130452199402594546/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130452199402594546/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 51,
+      "category": "motion-and-effects",
+      "slug": "happywan-2130364247418839365",
+      "source": "https://x.com/YouArtStudio/status/2130364247418839365",
+      "author": "https://x.com/YouArtStudio",
+      "handle": "YouArtStudio",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130364247418839365/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130364247418839365/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130364247418839365/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 52,
+      "category": "motion-and-effects",
+      "slug": "happywan-2130269505318469832",
+      "source": "https://x.com/Caden_Flux/status/2130269505318469832",
+      "author": "https://x.com/Caden_Flux",
+      "handle": "Caden_Flux",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130269505318469832/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130269505318469832/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130269505318469832/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 53,
+      "category": "motion-and-effects",
+      "slug": "happywan-2130369891781742678",
+      "source": "https://x.com/YouArtStudio/status/2130369891781742678",
+      "author": "https://x.com/YouArtStudio",
+      "handle": "YouArtStudio",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130369891781742678/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130369891781742678/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130369891781742678/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 54,
+      "category": "motion-and-effects",
+      "slug": "happywan-2130271532488204438",
+      "source": "https://x.com/yourPlugAI/status/2130271532488204438",
+      "author": "https://x.com/yourPlugAI",
+      "handle": "yourPlugAI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130271532488204438/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130271532488204438/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130271532488204438/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 55,
+      "category": "motion-and-effects",
+      "slug": "happywan-2130381888649121808",
+      "source": "https://x.com/bonsaixbt/status/2130381888649121808",
+      "author": "https://x.com/bonsaixbt",
+      "handle": "bonsaixbt",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130381888649121808/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130381888649121808/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130381888649121808/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Tutorial",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 56,
+      "category": "motion-and-effects",
+      "slug": "happywan-2130391969541066917",
+      "source": "https://x.com/luche_whitewing/status/2130391969541066917",
+      "author": "https://x.com/luche_whitewing",
+      "handle": "luche_whitewing",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130391969541066917/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130391969541066917/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130391969541066917/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 57,
+      "category": "motion-and-effects",
+      "slug": "happywan-2130387910570783105",
+      "source": "https://x.com/AIllusionC/status/2130387910570783105",
+      "author": "https://x.com/AIllusionC",
+      "handle": "AIllusionC",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130387910570783105/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130387910570783105/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130387910570783105/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 58,
+      "category": "motion-and-effects",
+      "slug": "happywan-2130316529023754289",
+      "source": "https://x.com/dVGBP2SIqE55447/status/2130316529023754289",
+      "author": "https://x.com/dVGBP2SIqE55447",
+      "handle": "dVGBP2SIqE55447",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130316529023754289/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130316529023754289/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130316529023754289/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 59,
+      "category": "long-scenes-and-shorts",
+      "slug": "happywan-2130487170586779898",
+      "source": "https://x.com/happy20250912/status/2130487170586779898",
+      "author": "https://x.com/happy20250912",
+      "handle": "happy20250912",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130487170586779898/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130487170586779898/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130487170586779898/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 60,
+      "category": "long-scenes-and-shorts",
+      "slug": "happywan-2130398338034143320",
+      "source": "https://x.com/shishirdotai/status/2130398338034143320",
+      "author": "https://x.com/shishirdotai",
+      "handle": "shishirdotai",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130398338034143320/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130398338034143320/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130398338034143320/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 61,
+      "category": "long-scenes-and-shorts",
+      "slug": "happywan-2130366757680611760",
+      "source": "https://x.com/xIrissy/status/2130366757680611760",
+      "author": "https://x.com/xIrissy",
+      "handle": "xIrissy",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130366757680611760/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130366757680611760/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130366757680611760/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 62,
+      "category": "long-scenes-and-shorts",
+      "slug": "happywan-2130277749818605946",
+      "source": "https://x.com/saniaspeaks_/status/2130277749818605946",
+      "author": "https://x.com/saniaspeaks_",
+      "handle": "saniaspeaks_",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130277749818605946/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130277749818605946/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130277749818605946/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 63,
+      "category": "long-scenes-and-shorts",
+      "slug": "happywan-2130319981288329579",
+      "source": "https://x.com/mjlc_ma/status/2130319981288329579",
+      "author": "https://x.com/mjlc_ma",
+      "handle": "mjlc_ma",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130319981288329579/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130319981288329579/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130319981288329579/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 64,
+      "category": "long-scenes-and-shorts",
+      "slug": "happywan-2130284048232886756",
+      "source": "https://x.com/YaseenK7212/status/2130284048232886756",
+      "author": "https://x.com/YaseenK7212",
+      "handle": "YaseenK7212",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130284048232886756/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130284048232886756/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130284048232886756/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 65,
+      "category": "long-scenes-and-shorts",
+      "slug": "happywan-2130509167517659409",
+      "source": "https://x.com/Kashiko_AIart/status/2130509167517659409",
+      "author": "https://x.com/Kashiko_AIart",
+      "handle": "Kashiko_AIart",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130509167517659409/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130509167517659409/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130509167517659409/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 66,
+      "category": "long-scenes-and-shorts",
+      "slug": "happywan-2130480678827598082",
+      "source": "https://x.com/KanaWorks_AI/status/2130480678827598082",
+      "author": "https://x.com/KanaWorks_AI",
+      "handle": "KanaWorks_AI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130480678827598082/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130480678827598082/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130480678827598082/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 67,
+      "category": "long-scenes-and-shorts",
+      "slug": "happywan-2130320035256185026",
+      "source": "https://x.com/Unclekripto/status/2130320035256185026",
+      "author": "https://x.com/Unclekripto",
+      "handle": "Unclekripto",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130320035256185026/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130320035256185026/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130320035256185026/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 68,
+      "category": "long-scenes-and-shorts",
+      "slug": "happywan-2130273462409392611",
+      "source": "https://x.com/oggii_0/status/2130273462409392611",
+      "author": "https://x.com/oggii_0",
+      "handle": "oggii_0",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130273462409392611/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130273462409392611/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130273462409392611/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 69,
+      "category": "long-scenes-and-shorts",
+      "slug": "happywan-2130460009381372097",
+      "source": "https://x.com/wadda1018/status/2130460009381372097",
+      "author": "https://x.com/wadda1018",
+      "handle": "wadda1018",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130460009381372097/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130460009381372097/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130460009381372097/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 70,
+      "category": "long-scenes-and-shorts",
+      "slug": "happywan-2130477319563395082",
+      "source": "https://x.com/postedgo/status/2130477319563395082",
+      "author": "https://x.com/postedgo",
+      "handle": "postedgo",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130477319563395082/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130477319563395082/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130477319563395082/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 71,
+      "category": "long-scenes-and-shorts",
+      "slug": "happywan-2130297594698186759",
+      "source": "https://x.com/Nurakidah16/status/2130297594698186759",
+      "author": "https://x.com/Nurakidah16",
+      "handle": "Nurakidah16",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130297594698186759/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130297594698186759/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130297594698186759/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 72,
+      "category": "long-scenes-and-shorts",
+      "slug": "happywan-2130290045881913488",
+      "source": "https://x.com/thisismariaa25/status/2130290045881913488",
+      "author": "https://x.com/thisismariaa25",
+      "handle": "thisismariaa25",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130290045881913488/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130290045881913488/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130290045881913488/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 73,
+      "category": "long-scenes-and-shorts",
+      "slug": "happywan-2130352147661242704",
+      "source": "https://x.com/RDX_arXS/status/2130352147661242704",
+      "author": "https://x.com/RDX_arXS",
+      "handle": "RDX_arXS",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130352147661242704/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130352147661242704/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130352147661242704/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 74,
+      "category": "long-scenes-and-shorts",
+      "slug": "happywan-2130277286599639141",
+      "source": "https://x.com/urcisarci/status/2130277286599639141",
+      "author": "https://x.com/urcisarci",
+      "handle": "urcisarci",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130277286599639141/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130277286599639141/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130277286599639141/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 75,
+      "category": "long-scenes-and-shorts",
+      "slug": "happywan-2130407077151674580",
+      "source": "https://x.com/ToshiArte/status/2130407077151674580",
+      "author": "https://x.com/ToshiArte",
+      "handle": "ToshiArte",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130407077151674580/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130407077151674580/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130407077151674580/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 76,
+      "category": "long-scenes-and-shorts",
+      "slug": "happywan-2130374601729515669",
+      "source": "https://x.com/Rukon__Kholifa/status/2130374601729515669",
+      "author": "https://x.com/Rukon__Kholifa",
+      "handle": "Rukon__Kholifa",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130374601729515669/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130374601729515669/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130374601729515669/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 77,
+      "category": "animation-and-characters",
+      "slug": "happywan-2130334350998913486",
+      "source": "https://x.com/xmliisu/status/2130334350998913486",
+      "author": "https://x.com/xmliisu",
+      "handle": "xmliisu",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130334350998913486/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130334350998913486/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130334350998913486/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 78,
+      "category": "animation-and-characters",
+      "slug": "happywan-2130423012608573502",
+      "source": "https://x.com/hippieh0p/status/2130423012608573502",
+      "author": "https://x.com/hippieh0p",
+      "handle": "hippieh0p",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130423012608573502/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130423012608573502/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130423012608573502/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 79,
+      "category": "animation-and-characters",
+      "slug": "happywan-2130447511886450972",
+      "source": "https://x.com/manganow_ai/status/2130447511886450972",
+      "author": "https://x.com/manganow_ai",
+      "handle": "manganow_ai",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130447511886450972/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130447511886450972/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130447511886450972/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Integration",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 80,
+      "category": "animation-and-characters",
+      "slug": "happywan-2130401791309402148",
+      "source": "https://x.com/EHuanglu/status/2130401791309402148",
+      "author": "https://x.com/EHuanglu",
+      "handle": "EHuanglu",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130401791309402148/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130401791309402148/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130401791309402148/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 81,
+      "category": "animation-and-characters",
+      "slug": "happywan-2130281775704523129",
+      "source": "https://x.com/Artedeingenio/status/2130281775704523129",
+      "author": "https://x.com/Artedeingenio",
+      "handle": "Artedeingenio",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130281775704523129/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130281775704523129/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130281775704523129/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 82,
+      "category": "animation-and-characters",
+      "slug": "happywan-2130425377071710693",
+      "source": "https://x.com/Agonyframe/status/2130425377071710693",
+      "author": "https://x.com/Agonyframe",
+      "handle": "Agonyframe",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130425377071710693/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130425377071710693/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130425377071710693/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 83,
+      "category": "animation-and-characters",
+      "slug": "happywan-2130490975290368418",
+      "source": "https://x.com/Kashiko_AIart/status/2130490975290368418",
+      "author": "https://x.com/Kashiko_AIart",
+      "handle": "Kashiko_AIart",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130490975290368418/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130490975290368418/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130490975290368418/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 84,
+      "category": "animation-and-characters",
+      "slug": "happywan-2130268155868275132",
+      "source": "https://x.com/xIrissy/status/2130268155868275132",
+      "author": "https://x.com/xIrissy",
+      "handle": "xIrissy",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130268155868275132/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130268155868275132/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130268155868275132/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 85,
+      "category": "animation-and-characters",
+      "slug": "happywan-2130401893105205483",
+      "source": "https://x.com/RoselieProject/status/2130401893105205483",
+      "author": "https://x.com/RoselieProject",
+      "handle": "RoselieProject",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130401893105205483/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130401893105205483/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130401893105205483/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 86,
+      "category": "animation-and-characters",
+      "slug": "happywan-2130414210127712761",
+      "source": "https://x.com/yourself_life/status/2130414210127712761",
+      "author": "https://x.com/yourself_life",
+      "handle": "yourself_life",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130414210127712761/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130414210127712761/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130414210127712761/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 87,
+      "category": "animation-and-characters",
+      "slug": "happywan-2130293416215052761",
+      "source": "https://x.com/BaneBabs/status/2130293416215052761",
+      "author": "https://x.com/BaneBabs",
+      "handle": "BaneBabs",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130293416215052761/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130293416215052761/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130293416215052761/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 88,
+      "category": "ads-and-ugc",
+      "slug": "happywan-2130320536743845889",
+      "source": "https://x.com/simonecanciello/status/2130320536743845889",
+      "author": "https://x.com/simonecanciello",
+      "handle": "simonecanciello",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130320536743845889/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130320536743845889/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130320536743845889/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Tutorial",
+      "date": "2026-12-08",
+      "prompt_sha256": "0775adcc3edf4091e3d95862a516a00ff67eb145a8a233179d70090c2577c8d2"
+    },
+    {
+      "number": 89,
+      "category": "ads-and-ugc",
+      "slug": "happywan-2130312410951037336",
+      "source": "https://x.com/heyrobinai/status/2130312410951037336",
+      "author": "https://x.com/heyrobinai",
+      "handle": "heyrobinai",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130312410951037336/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130312410951037336/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130312410951037336/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Tutorial",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 90,
+      "category": "ads-and-ugc",
+      "slug": "happywan-2130277947974270981",
+      "source": "https://x.com/ShamiWeb3/status/2130277947974270981",
+      "author": "https://x.com/ShamiWeb3",
+      "handle": "ShamiWeb3",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130277947974270981/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130277947974270981/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130277947974270981/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 91,
+      "category": "voice-and-performance",
+      "slug": "happywan-2130335861116108948",
+      "source": "https://x.com/shishirdotai/status/2130335861116108948",
+      "author": "https://x.com/shishirdotai",
+      "handle": "shishirdotai",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130335861116108948/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130335861116108948/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130335861116108948/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 92,
+      "category": "voice-and-performance",
+      "slug": "happywan-2130484726742090035",
+      "source": "https://x.com/studio_oneroom/status/2130484726742090035",
+      "author": "https://x.com/studio_oneroom",
+      "handle": "studio_oneroom",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130484726742090035/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130484726742090035/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130484726742090035/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Limit",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 93,
+      "category": "voice-and-performance",
+      "slug": "happywan-2130437268066402438",
+      "source": "https://x.com/anonenonenonene/status/2130437268066402438",
+      "author": "https://x.com/anonenonenonene",
+      "handle": "anonenonenonene",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130437268066402438/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130437268066402438/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130437268066402438/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Limit",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 94,
+      "category": "voice-and-performance",
+      "slug": "happywan-2130382196003295728",
+      "source": "https://x.com/CaptainHaHaa/status/2130382196003295728",
+      "author": "https://x.com/CaptainHaHaa",
+      "handle": "CaptainHaHaa",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130382196003295728/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130382196003295728/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130382196003295728/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 95,
+      "category": "voice-and-performance",
+      "slug": "happywan-2130284199588298980",
+      "source": "https://x.com/ai_bl_universe/status/2130284199588298980",
+      "author": "https://x.com/ai_bl_universe",
+      "handle": "ai_bl_universe",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130284199588298980/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130284199588298980/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130284199588298980/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 96,
+      "category": "voice-and-performance",
+      "slug": "happywan-2130422181486027245",
+      "source": "https://x.com/egachan_ceao/status/2130422181486027245",
+      "author": "https://x.com/egachan_ceao",
+      "handle": "egachan_ceao",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130422181486027245/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130422181486027245/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130422181486027245/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 97,
+      "category": "voice-and-performance",
+      "slug": "happywan-2130464343297044937",
+      "source": "https://x.com/PDyv9gdatT4132/status/2130464343297044937",
+      "author": "https://x.com/PDyv9gdatT4132",
+      "handle": "PDyv9gdatT4132",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130464343297044937/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130464343297044937/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130464343297044937/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Tutorial",
+      "date": "2026-12-09",
+      "prompt_sha256": null
+    },
+    {
+      "number": 98,
+      "category": "voice-and-performance",
+      "slug": "happywan-2130350321700356252",
+      "source": "https://x.com/navi_Ai2/status/2130350321700356252",
+      "author": "https://x.com/navi_Ai2",
+      "handle": "navi_Ai2",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130350321700356252/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130350321700356252/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130350321700356252/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 99,
+      "category": "voice-and-performance",
+      "slug": "happywan-2130347469204844645",
+      "source": "https://x.com/miiarosee7/status/2130347469204844645",
+      "author": "https://x.com/miiarosee7",
+      "handle": "miiarosee7",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130347469204844645/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130347469204844645/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130347469204844645/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 100,
+      "category": "voice-and-performance",
+      "slug": "happywan-2130293156193439974",
+      "source": "https://x.com/LioraSolveil/status/2130293156193439974",
+      "author": "https://x.com/LioraSolveil",
+      "handle": "LioraSolveil",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130293156193439974/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130293156193439974/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130293156193439974/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    },
+    {
+      "number": 101,
+      "category": "voice-and-performance",
+      "slug": "happywan-2130291175882113465",
+      "source": "https://x.com/stn_aicreator/status/2130291175882113465",
+      "author": "https://x.com/stn_aicreator",
+      "handle": "stn_aicreator",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130291175882113465/preview.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130291175882113465/01-poster.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/happyhorse-1.0/media/happywan-20261209/2130291175882113465/01.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Evaluation",
+      "date": "2026-12-08",
+      "prompt_sha256": null
+    }
+  ]
+}
